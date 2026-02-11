@@ -1,0 +1,233 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arabic Text Summarization Project</title>
+    <style>
+        :root {
+            --primary-color: #0F6B36; /* Dark Green from document */
+            --text-color: #333;
+            --bg-color: #f4f4f9;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: var(--card-bg);
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        h1, h2 {
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h1 {
+            text-align: center;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-left: 5px solid var(--primary-color);
+            padding-left: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul, ol {
+            margin-bottom: 20px;
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        /* Flowchart styling for Methodology */
+        .flow-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .flow-step {
+            background-color: #e8f5e9;
+            border: 1px solid var(--primary-color);
+            color: var(--text-color);
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            width: 80%;
+            text-align: center;
+            position: relative;
+        }
+
+        .flow-step::after {
+            content: "↓";
+            display: block;
+            position: absolute;
+            bottom: -22px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .flow-step:last-child::after {
+            display: none;
+        }
+
+        .highlight-box {
+            background-color: #f9f9f9;
+            border-left: 4px solid #ddd;
+            padding: 15px;
+            margin: 15px 0;
+            font-style: italic;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Arabic Text Summarization System</h1>
+
+    <section>
+        <h2>Abstract</h2>
+        <p>This project aims to build an intelligent Arabic text summarization system using Artificial Intelligence. The goal is to create a tool that can read long Arabic texts such as news articles, reports, and research papers, and produce a short summary that keeps the main meaning and key ideas.</p>
+        <p>The system will help people save time and understand content faster. It will support Arabic Natural Language Processing (NLP), which still lacks many tools compared to English and other languages.</p>
+    </section>
+
+    <section>
+        <h2>Overview</h2>
+        <p>This project is about building a smart system that can summarize Arabic text automatically using Artificial Intelligence. The idea is to help people understand long Arabic articles, news, and research papers quickly.</p>
+        <p>The system will take a long Arabic text as input, clean it, remove unnecessary words, and find the most important sentences. Then, it will combine them into a short summary that keeps the main meaning.</p>
+        <p>Arabic text summarization is important because Arabic is a complex language with many forms, and there are not enough tools made for it. This project will help improve Arabic language processing and make information easier to read and share.</p>
+    </section>
+
+    <section>
+        <h2>The Problem Statement</h2>
+        <p>There are many AI systems that summarize English text, but very few can handle Arabic correctly. Arabic has different grammar rules, diacritics, and dialects, which make it hard for general models to summarize it well.</p>
+        <p>Most existing Arabic summarization tools are not accurate, they produce summaries with grammar errors or missing important ideas.</p>
+        <p>Because of that, there is a need for a system built especially for Arabic, designed to understand its structure and generate summaries that are both short and clear.</p>
+    </section>
+
+    <section>
+        <h2>The Objective</h2>
+        <ul>
+            <li>Supports Arabic research in NLP, a field that still has limited Arabic resources.</li>
+            <li>Saves time for students, researchers, and professionals.</li>
+            <li>Can be used in journalism, education, and academic work to make information easier to read.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Type of Summarization</h2>
+        <p>The project uses <strong>Extractive Summarization</strong>, which means the system selects the most important sentences from the original text and combines them into a summary.</p>
+        <p>Before doing that, the system cleans the text, removes repeated words, and deletes common Arabic stopwords (e.g., مثل: من، على، في...).</p>
+    </section>
+
+    <section>
+        <h2>Why Focus on Arabic Language?</h2>
+        <p>Although global AI models can summarize Arabic, their results are often inaccurate and contain grammar mistakes.</p>
+        <p>Our project is built especially for Arabic, so it can handle diacritics, grammar, and different dialects (like Iraqi, Egyptian, and Gulf Arabic) more accurately.</p>
+    </section>
+
+    <section>
+        <h2>Project Beneficiaries</h2>
+        <ul>
+            <li><strong>Researchers and Students:</strong> To summarize long papers or studies quickly.</li>
+            <li><strong>Journalists:</strong> To create short news summaries faster.</li>
+            <li><strong>Teachers and Universities:</strong> To simplify reading materials and research content.</li>
+            <li><strong>General Users:</strong> Anyone who wants to understand long Arabic texts easily.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Methodology</h2>
+        <p>The project follows a specific pipeline to process the text. Below is the workflow:</p>
+        
+        <div class="flow-container">
+            <div class="flow-step">1. User Input<br><span style="font-weight:normal; font-size:0.9rem;">(User enters Arabic text)</span></div>
+            <div class="flow-step">2. Text Preprocessing<br><span style="font-weight:normal; font-size:0.9rem;">(Cleaning and removing punctuation)</span></div>
+            <div class="flow-step">3. Remove Stopwords<br><span style="font-weight:normal; font-size:0.9rem;">(Delete common words that don't add meaning)</span></div>
+            <div class="flow-step">4. Stemming<br><span style="font-weight:normal; font-size:0.9rem;">(Reduce words to their root form)</span></div>
+            <div class="flow-step">5. Word Frequency Calculation<br><span style="font-weight:normal; font-size:0.9rem;">(Count how often each word appears)</span></div>
+            <div class="flow-step">6. Ranking Sentences<br><span style="font-weight:normal; font-size:0.9rem;">(Score sentences based on word importance)</span></div>
+            <div class="flow-step">7. Select Sentences<br><span style="font-weight:normal; font-size:0.9rem;">(Choose the highest-scoring sentences)</span></div>
+            <div class="flow-step">8. Final Summary<br><span style="font-weight:normal; font-size:0.9rem;">(Combine them to produce the output)</span></div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Machine Learning Component</h2>
+        <p>Machine Learning is a core component of this project, as it enables the system to automatically identify the most important information within Arabic texts without manual rules. The summarization process relies on supervised and unsupervised learning concepts, where statistical and linguistic features are learned from the data itself.</p>
+        
+        <div class="highlight-box">
+            In this project, Machine Learning techniques such as <strong>TextRank</strong> and <strong>frequency-based models</strong> are used to score and rank sentences based on word importance, sentence relevance, and contextual weight.
+        </div>
+
+        <p>The model learns patterns related to sentence position, keyword frequency, and semantic relevance, allowing it to select sentences that best represent the original text.</p>
+        <p>Machine Learning also improves system performance by adapting to different writing styles and text lengths. Through evaluation using <strong>ROUGE metrics</strong>, the model can be refined and optimized to produce more accurate and coherent summaries. This integration of Machine Learning ensures scalability, consistency, and improved summarization quality compared to rule-based approaches.</p>
+    </section>
+
+    <section>
+        <h2>Expected Results</h2>
+        <p>The project will produce a working prototype that summarizes Arabic text automatically. Users will enter a paragraph or article and receive a clear, short summary.</p>
+    </section>
+
+    <section>
+        <h2>Future Work</h2>
+        <ol>
+            <li><strong>Voice Summarization:</strong> Add speech recognition (ASR) to summarize meeting recordings.</li>
+            <li><strong>Dialect Support:</strong> Improve the system to handle Iraqi, Egyptian, and Gulf Arabic.</li>
+            <li><strong>Abstractive Summarization:</strong> Make the model write summaries in new wording instead of only copying sentences.</li>
+            <li><strong>Creative Text Generation:</strong> Expand to generate new creative texts from the summarized ideas.</li>
+        </ol>
+    </section>
+
+    <footer>
+        <p>&copy; Arabic Text Summarization Project Documentation</p>
+    </footer>
+</div>
+
+</body>
+</html>
